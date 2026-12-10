@@ -1,0 +1,78 @@
+
+[
+    {
+        "question": "What are the recommendations for the first-trimester ultrasound scan?",
+        "expected_source": "isuog_first_trimester_guidelines.pdf",
+        "expected_page": 1
+    },
+    {
+        "question": "At what gestational age should the first-trimester ultrasound scan be performed?",
+        "expected_source": "isuog_first_trimester_guidelines.pdf",
+        "expected_page": 1
+    },
+    {
+        "question": "What is the purpose of the first-trimester ultrasound scan?",
+        "expected_source": "isuog_first_trimester_guidelines.pdf",
+        "expected_page": 1
+    },
+    {
+        "question": "When should the routine mid-trimester fetal ultrasound scan be performed?",
+        "expected_source": "isuog_mid_trimester_guidelines.pdf",
+        "expected_page": 2
+    },
+    {
+        "question": "Who should be offered a mid-trimester fetal ultrasound scan?",
+        "expected_source": "isuog_mid_trimester_guidelines.pdf",
+        "expected_page": 2
+    },
+    {
+        "question": "What are the recommendations for the routine mid-trimester fetal ultrasound scan?",
+        "expected_source": "isuog_mid_trimester_guidelines.pdf",
+        "expected_page": 2
+    },
+   {
+    "question": "What minimum number of antenatal care contacts does WHO recommend?",
+    "expected_source": "who_antenatal_care.pdf",
+    "expected_page": 18
+},
+{
+        "question": "How are common maternal fetal ultrasound planes classified?",
+        "expected_source": "fetal_ultrasound_standard_planes.pdf",
+        "expected_page": 1
+},
+{
+        "question": "How is artificial intelligence applied in fetal ultrasound?",
+        "expected_source": "ai_in_fetal_ultrasound.pdf",
+        "expected_page": 1
+},
+{
+        "question": "What are the applications and progress of AI in fetal ultrasound?",
+        "expected_source": "ai_in_fetal_ultrasound.pdf",
+        "expected_page": 1
+},
+{
+    "question": "What is the recommended number of antenatal care contacts during pregnancy?",
+    "expected_source": "who_antenatal_care.pdf",
+    "expected_page": 18
+},
+{
+    "question": "What important assessments are performed during the first-trimester ultrasound scan?",
+    "expected_source": "isuog_first_trimester_guidelines.pdf",
+    "expected_page": 1
+},
+{
+    "question": "What is the recommended gestational period for the routine fetal anomaly scan?",
+    "expected_source": "isuog_mid_trimester_guidelines.pdf",
+    "expected_page": 2
+},
+{
+    "question": "What six classes are used to categorize maternal-fetal ultrasound images?",
+    "expected_source": "fetal_ultrasound_standard_planes.pdf",
+    "expected_page": 1
+},
+{
+    "question": "What role does artificial intelligence play in fetal biometric measurement?",
+    "expected_source": "ai_in_fetal_ultrasound.pdf",
+    "expected_page": 1
+}
+]

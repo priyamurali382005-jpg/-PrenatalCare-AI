@@ -1,0 +1,57 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Model files and caches
+.cache/
+huggingface/
+*.pt
+*.pth
+*.onnx
+
+# Raw ultrasound dataset
+data/raw/
+
+# Local agent configuration
+.agents/
+.claude/
+
+# Temporary files
+*.tmp
+*.bak
+data/*.db
+RAG module/
+
+# Source documents and generated RAG artifacts
+documents/raw/*.pdf
+documents/extracted/*.json
+documents/extracted/*.npy
+documents/extracted/*.bin
+documents/extracted/*.txt
+documents/extracted/who_page_inspection/
+app/main_backup.py
+src/rag/evaluate_rag_answers_backup.py
+src/rag/evaluate_rag_answers_backup.py
